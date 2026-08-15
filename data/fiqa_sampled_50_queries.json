@@ -1,0 +1,529 @@
+[
+  {
+    "index": 1,
+    "query_id": "3394",
+    "query_text": "What is the easiest way to back-test index funds and ETFs?",
+    "num_relevant_docs": 4,
+    "relevant_corpus_ids": [
+      "445971",
+      "342258",
+      "129319",
+      "570664"
+    ]
+  },
+  {
+    "index": 2,
+    "query_id": "5505",
+    "query_text": "Can I deduct interest and fees on a loan for qualified medical expenses?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "100387"
+    ]
+  },
+  {
+    "index": 3,
+    "query_id": "6792",
+    "query_text": "Where to find the full book of outstanding bids/asks for a stock?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "485973"
+    ]
+  },
+  {
+    "index": 4,
+    "query_id": "6909",
+    "query_text": "Why do stocks priced above $2.00 on the ASX sometimes move in $0.005 increments?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "127012"
+    ]
+  },
+  {
+    "index": 5,
+    "query_id": "4946",
+    "query_text": "Something looks off about Mitsubishi financial data",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "121690"
+    ]
+  },
+  {
+    "index": 6,
+    "query_id": "4125",
+    "query_text": "Alternative means of salary for my employees",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "344648",
+      "72046"
+    ]
+  },
+  {
+    "index": 7,
+    "query_id": "6009",
+    "query_text": "Why can low volume move a stock price drastically?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "228983"
+    ]
+  },
+  {
+    "index": 8,
+    "query_id": "9598",
+    "query_text": "How do index funds actually work?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "379311"
+    ]
+  },
+  {
+    "index": 9,
+    "query_id": "10645",
+    "query_text": "Explain the details and benefits of rebalancing a retirement portfolio?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "588607",
+      "22221"
+    ]
+  },
+  {
+    "index": 10,
+    "query_id": "7441",
+    "query_text": "Since many brokers disallow investors from shorting sub-$5 stocks, why don't all companies split their stock until it is sub-$5",
+    "num_relevant_docs": 3,
+    "relevant_corpus_ids": [
+      "537418",
+      "514500",
+      "117576"
+    ]
+  },
+  {
+    "index": 11,
+    "query_id": "5080",
+    "query_text": "Is there a standard or best practice way to handle money from an expiring UTMA account?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "256055"
+    ]
+  },
+  {
+    "index": 12,
+    "query_id": "9329",
+    "query_text": "Interactive Brokers: IOPTS and list of structured products",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "523913",
+      "326991"
+    ]
+  },
+  {
+    "index": 13,
+    "query_id": "6479",
+    "query_text": "Trading on exchanges or via brokerage companies?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "272008",
+      "404339"
+    ]
+  },
+  {
+    "index": 14,
+    "query_id": "8513",
+    "query_text": "Buy on dip when earnings fail?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "270573"
+    ]
+  },
+  {
+    "index": 15,
+    "query_id": "10109",
+    "query_text": "Why does Charles Schwab have a Mandatory Settlement Period after selling stocks?",
+    "num_relevant_docs": 7,
+    "relevant_corpus_ids": [
+      "28314",
+      "506374",
+      "93231",
+      "156029",
+      "406974",
+      "499849",
+      "566591"
+    ]
+  },
+  {
+    "index": 16,
+    "query_id": "4844",
+    "query_text": "How to read bond yield quotes? What do the time, coupon, price, yield, and time mean?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "275257",
+      "192193"
+    ]
+  },
+  {
+    "index": 17,
+    "query_id": "8544",
+    "query_text": "Strategies to recover from a bad short-term call options purchase where the underlying dropped instead?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "214003",
+      "267113"
+    ]
+  },
+  {
+    "index": 18,
+    "query_id": "4823",
+    "query_text": "Close to retirement & we may move within 7 years. Should we re-finance our mortgage, or not?",
+    "num_relevant_docs": 3,
+    "relevant_corpus_ids": [
+      "104726",
+      "362919",
+      "561929"
+    ]
+  },
+  {
+    "index": 19,
+    "query_id": "1085",
+    "query_text": "How do disputed debts work on credit reports?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "467737",
+      "393710"
+    ]
+  },
+  {
+    "index": 20,
+    "query_id": "2388",
+    "query_text": "Do financial advisors get better deals on mortgages?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "104988"
+    ]
+  },
+  {
+    "index": 21,
+    "query_id": "6891",
+    "query_text": "What is the theory behind Rick Van Ness's risk calculation in the video about diversification?",
+    "num_relevant_docs": 3,
+    "relevant_corpus_ids": [
+      "277217",
+      "463837",
+      "474351"
+    ]
+  },
+  {
+    "index": 22,
+    "query_id": "2568",
+    "query_text": "How to pay with cash when car shopping?",
+    "num_relevant_docs": 7,
+    "relevant_corpus_ids": [
+      "139047",
+      "388798",
+      "296769",
+      "346042",
+      "108739",
+      "590082",
+      "127353"
+    ]
+  },
+  {
+    "index": 23,
+    "query_id": "7702",
+    "query_text": "Bond ETFs vs actual bonds",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "387277",
+      "558924"
+    ]
+  },
+  {
+    "index": 24,
+    "query_id": "2376",
+    "query_text": "Why do gas stations charge different amounts in the same local area?",
+    "num_relevant_docs": 8,
+    "relevant_corpus_ids": [
+      "64263",
+      "549833",
+      "91545",
+      "324411",
+      "114417",
+      "407455",
+      "402249",
+      "244961"
+    ]
+  },
+  {
+    "index": 25,
+    "query_id": "4339",
+    "query_text": "What could happen to Detroit Municipal bonds because of Detroit's filing for bankruptcy?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "386531",
+      "488615"
+    ]
+  },
+  {
+    "index": 26,
+    "query_id": "5427",
+    "query_text": "How do auto-loan payments factor into taxes for cars that are solely used by dependent(s)?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "200603",
+      "323284"
+    ]
+  },
+  {
+    "index": 27,
+    "query_id": "7734",
+    "query_text": "Can PE ratio of stocks be compared to other investments?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "226070",
+      "433905"
+    ]
+  },
+  {
+    "index": 28,
+    "query_id": "2486",
+    "query_text": "Is working on a W2 basis, with benefits paid to me, a good idea?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "487791"
+    ]
+  },
+  {
+    "index": 29,
+    "query_id": "7071",
+    "query_text": "ESPP strategy - Sell right away or hold?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "124230",
+      "238629"
+    ]
+  },
+  {
+    "index": 30,
+    "query_id": "8537",
+    "query_text": "What is an \u201cOptions Account\u201d?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "6574"
+    ]
+  },
+  {
+    "index": 31,
+    "query_id": "7178",
+    "query_text": "Should an ADR that is being delisted be sold off?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "401329"
+    ]
+  },
+  {
+    "index": 32,
+    "query_id": "4777",
+    "query_text": "How to finance necessary repairs to our home in order to sell it?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "590710"
+    ]
+  },
+  {
+    "index": 33,
+    "query_id": "2398",
+    "query_text": "Frustrated Landlord",
+    "num_relevant_docs": 5,
+    "relevant_corpus_ids": [
+      "118730",
+      "509391",
+      "363810",
+      "224654",
+      "590489"
+    ]
+  },
+  {
+    "index": 34,
+    "query_id": "849",
+    "query_text": "Accounting for reimbursements that exceed actual expenses",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "557186"
+    ]
+  },
+  {
+    "index": 35,
+    "query_id": "7534",
+    "query_text": "Can you explain why it's better to invest now rather than waiting for the market to dip?",
+    "num_relevant_docs": 3,
+    "relevant_corpus_ids": [
+      "175821",
+      "89714",
+      "358125"
+    ]
+  },
+  {
+    "index": 36,
+    "query_id": "5021",
+    "query_text": "Is there a more flexible stock chart service, e.g. permitting choice of colours when comparing multiple stocks?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "589285"
+    ]
+  },
+  {
+    "index": 37,
+    "query_id": "6131",
+    "query_text": "Is it ever a good idea to close credit cards?",
+    "num_relevant_docs": 12,
+    "relevant_corpus_ids": [
+      "326094",
+      "365263",
+      "218088",
+      "252534",
+      "381720",
+      "235452",
+      "170204",
+      "416679",
+      "334111",
+      "2460",
+      "368806",
+      "258465"
+    ]
+  },
+  {
+    "index": 38,
+    "query_id": "10136",
+    "query_text": "How to minimise the risk of a reduction in purchase power in case of Brexit for money held in a bank account?",
+    "num_relevant_docs": 3,
+    "relevant_corpus_ids": [
+      "526115",
+      "152316",
+      "290930"
+    ]
+  },
+  {
+    "index": 39,
+    "query_id": "9548",
+    "query_text": "How do I research, analyze, and choose the right mutual fund for a roth ira?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "297290"
+    ]
+  },
+  {
+    "index": 40,
+    "query_id": "4942",
+    "query_text": "find stock composition of a publicly traded fund",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "357685"
+    ]
+  },
+  {
+    "index": 41,
+    "query_id": "5090",
+    "query_text": "Should I take a student loan to pursue my undergraduate studies in France?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "436493",
+      "12988"
+    ]
+  },
+  {
+    "index": 42,
+    "query_id": "6005",
+    "query_text": "Why might it be advisable to keep student debt vs. paying it off quickly?",
+    "num_relevant_docs": 13,
+    "relevant_corpus_ids": [
+      "135415",
+      "478457",
+      "345895",
+      "73310",
+      "384626",
+      "176498",
+      "149500",
+      "572272",
+      "414288",
+      "507544",
+      "390689",
+      "414534",
+      "270856"
+    ]
+  },
+  {
+    "index": 43,
+    "query_id": "7533",
+    "query_text": "Investing tax (savings)",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "162668",
+      "93853"
+    ]
+  },
+  {
+    "index": 44,
+    "query_id": "8034",
+    "query_text": "What is the average cost of a portfolio on a trading site?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "597351"
+    ]
+  },
+  {
+    "index": 45,
+    "query_id": "2330",
+    "query_text": "How can I determine if a debt consolidation offer is real or a scam?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "478514",
+      "104221"
+    ]
+  },
+  {
+    "index": 46,
+    "query_id": "7803",
+    "query_text": "Can the Delta be used to calculate the option premium given a certain target?",
+    "num_relevant_docs": 2,
+    "relevant_corpus_ids": [
+      "565926",
+      "157504"
+    ]
+  },
+  {
+    "index": 47,
+    "query_id": "1933",
+    "query_text": "UK sole trader who often buys products/services on behalf of clients \u2013 do I deduct from declared income or claim as allowable expenses?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "183612"
+    ]
+  },
+  {
+    "index": 48,
+    "query_id": "6849",
+    "query_text": "What do the points in a stock market index epresent?",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "44601"
+    ]
+  },
+  {
+    "index": 49,
+    "query_id": "7448",
+    "query_text": "If an index goes up because an underlying company issues more shares, what happens to the ETF",
+    "num_relevant_docs": 1,
+    "relevant_corpus_ids": [
+      "418150"
+    ]
+  },
+  {
+    "index": 50,
+    "query_id": "42",
+    "query_text": "What are the ins/outs of writing equipment purchases off as business expenses in a home based business?",
+    "num_relevant_docs": 3,
+    "relevant_corpus_ids": [
+      "272709",
+      "327263",
+      "331981"
+    ]
+  }
+]

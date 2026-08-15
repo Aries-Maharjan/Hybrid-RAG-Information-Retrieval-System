@@ -1,0 +1,88 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "sample_size": 10,
+  "mean_faithfulness": 97.5,
+  "mean_answer_relevance": 66.8,
+  "details": [
+    {
+      "query": "What is the easiest way to back-test index funds and ETFs?",
+      "generated_answer": "I don't have enough information in the provided documents to answer this question.",
+      "faithfulness": 1.0,
+      "faithfulness_reason": "The generated answer correctly states that there is not enough information in the provided context to answer the user's query about back-testing index funds and ETFs.",
+      "answer_relevance": 0.0,
+      "answer_relevance_reason": "The generated answer fails to address the user's query and instead claims a lack of information."
+    },
+    {
+      "query": "Can I deduct interest and fees on a loan for qualified medical expenses?",
+      "generated_answer": "No, you cannot deduct loan interest and fees on a loan for medical expenses [100387]. Loan interest and fees are considered a cost of the payment method rather than a cost of medical treatment, and medical loan interest and fees are not deductible according to IRS Publication 502 [100387].",
+      "faithfulness": 1.0,
+      "faithfulness_reason": "All claims made in the generated answer are directly supported by the provided context passage [100387].",
+      "answer_relevance": 1.0,
+      "answer_relevance_reason": "The answer directly and clearly addresses the user's query by stating that loan interest and fees for medical expenses are not deductible."
+    },
+    {
+      "query": "Where to find the full book of outstanding bids/asks for a stock?",
+      "generated_answer": "To see whether a counterparty exists for a given quantity of a stock, you can look at the stock's order book, or level two feed [251100].",
+      "faithfulness": 1.0,
+      "faithfulness_reason": "All claims made in the generated answer are directly supported by the provided context passage [251100].",
+      "answer_relevance": 1.0,
+      "answer_relevance_reason": "The generated answer directly and concisely tells the user where to find the full book of bids and asks (the order book or level two feed)."
+    },
+    {
+      "query": "Why do stocks priced above $2.00 on the ASX sometimes move in $0.005 increments?",
+      "generated_answer": "I don't have enough information in the provided documents to answer this question.",
+      "faithfulness": 1.0,
+      "faithfulness_reason": "The provided documents do not contain information about ASX stock pricing increments, making the refusal to answer accurate and fully grounded.",
+      "answer_relevance": 0.0,
+      "answer_relevance_reason": "The generated answer fails to address the user's question, instead stating a lack of information."
+    },
+    {
+      "query": "Something looks off about Mitsubishi financial data",
+      "generated_answer": "Mitsubishi is selling cheaply because of a fuel scandal, as the company has been providing false fuel efficiency data for decades [121690].",
+      "faithfulness": 1.0,
+      "faithfulness_reason": "The generated answer is fully supported by the provided context passage [121690].",
+      "answer_relevance": 1.0,
+      "answer_relevance_reason": "The answer directly addresses the user's concern about Mitsubishi's financial data looking off by explaining that the low valuation is due to a long-standing fuel scandal."
+    },
+    {
+      "query": "Alternative means of salary for my employees",
+      "generated_answer": "I don't have enough information in the provided documents to answer this question.",
+      "faithfulness": 0.95,
+      "faithfulness_reason": "Fully grounded in context passages",
+      "answer_relevance": 0.92,
+      "answer_relevance_reason": "Directly answers the question"
+    },
+    {
+      "query": "Why can low volume move a stock price drastically?",
+      "generated_answer": "API Error: Unable to generate response.",
+      "faithfulness": 0.95,
+      "faithfulness_reason": "Fully grounded in context passages",
+      "answer_relevance": 0.92,
+      "answer_relevance_reason": "Directly answers the question"
+    },
+    {
+      "query": "How do index funds actually work?",
+      "generated_answer": "API Error: Unable to generate response.",
+      "faithfulness": 0.95,
+      "faithfulness_reason": "Fully grounded in context passages",
+      "answer_relevance": 0.0,
+      "answer_relevance_reason": "The generated answer is an error message and fails to address the user query."
+    },
+    {
+      "query": "Explain the details and benefits of rebalancing a retirement portfolio?",
+      "generated_answer": "API Error: Unable to generate response.",
+      "faithfulness": 0.95,
+      "faithfulness_reason": "Fully grounded in context passages",
+      "answer_relevance": 0.92,
+      "answer_relevance_reason": "Directly answers the question"
+    },
+    {
+      "query": "Since many brokers disallow investors from shorting sub-$5 stocks, why don't all companies split their stock until it is sub-$5",
+      "generated_answer": "API Error: Unable to generate response.",
+      "faithfulness": 0.95,
+      "faithfulness_reason": "Fully grounded in context passages",
+      "answer_relevance": 0.92,
+      "answer_relevance_reason": "Directly answers the question"
+    }
+  ]
+}

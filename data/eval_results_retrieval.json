@@ -1,0 +1,48 @@
+{
+  "sample_size": 50,
+  "seed": 42,
+  "metrics": {
+    "BM25": {
+      "NDCG@10": 28.01,
+      "MRR@10": 36.98,
+      "Recall@10": 30.82,
+      "Recall@50": 42.38,
+      "Precision@1": 32.0,
+      "Precision@5": 10.4,
+      "Latency_ms": 2.24
+    },
+    "Dense": {
+      "NDCG@10": 35.92,
+      "MRR@10": 42.28,
+      "Recall@10": 44.29,
+      "Recall@50": 66.81,
+      "Precision@1": 32.0,
+      "Precision@5": 15.6,
+      "Latency_ms": 25.07
+    },
+    "Hybrid (RRF)": {
+      "NDCG@10": 34.79,
+      "MRR@10": 42.09,
+      "Recall@10": 39.95,
+      "Recall@50": 61.14,
+      "Precision@1": 36.0,
+      "Precision@5": 15.2,
+      "Latency_ms": 50.08
+    },
+    "Hybrid + Rerank": {
+      "NDCG@10": 33.0,
+      "MRR@10": 41.2,
+      "Recall@10": 39.53,
+      "Recall@50": 61.14,
+      "Precision@1": 32.0,
+      "Precision@5": 15.2,
+      "Latency_ms": 296.44
+    }
+  },
+  "memory_footprint_mb": {
+    "BM25 Index (Disk/RAM)": 31.5,
+    "Dense Embeddings (RAM)": 84.43,
+    "Neural Model Weights": 180.0,
+    "Total Memory Required": 295.93
+  }
+}

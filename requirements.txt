@@ -1,0 +1,33 @@
+# RAG Pipeline Dependencies
+# ─────────────────────────────────────────────────────────────
+# Core
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14.0
+
+# BM25 sparse retrieval (~500x faster than rank_bm25)
+bm25s>=0.2
+
+# Local embeddings & reranking (FREE, no API key needed)
+torch>=2.0
+sentence-transformers>=3.0
+transformers>=4.30
+
+# LLM generation (FREE -- Google Gemini, steps 7-8 only)
+google-generativeai>=0.5
+
+# Environment & utilities
+python-dotenv>=1.0
+tqdm>=4.60
+
+# Dataset download (one-time)
+datasets>=2.14
+
+# Scipy (required by bm25s for sparse matrices)
+scipy>=1.11
+
+# PDF generation (for guide)
+reportlab>=4.0
+
+# Chunking (semantic splitter)
+semantic-text-splitter>=0.11

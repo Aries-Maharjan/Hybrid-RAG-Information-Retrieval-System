@@ -1,0 +1,23 @@
+# API keys
+.env
+
+# Cached indexes and embeddings
+indexes/
+
+# Downloaded data
+data/fiqa/
+data/synthetic_eval/
+*.zip
+*.parquet
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
